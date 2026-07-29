@@ -6,7 +6,7 @@ from pathlib import Path
 from typing import List
 
 from fastapi import FastAPI, HTTPException
-from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel
 from shapely.geometry import Polygon
@@ -62,9 +62,9 @@ def label_path_for(image_name: str) -> Path:
 
 
 @app.get("/")
-def root() -> RedirectResponse:
-    """Open the single-page annotation interface."""
-    return RedirectResponse(url="/static/index.html")
+def root() -> FileResponse:
+    """Serve the annotation interface at the server's root URL."""
+    return FileResponse(BASE_DIR / "static" / "index.html")
 
 
 @app.get("/images")

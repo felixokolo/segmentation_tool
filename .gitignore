@@ -60,3 +60,5 @@ seg_labels/**
 
 # Keep the sample image exception after generic image rules.
 !detector_training_resized_512/images/102864_180224.png
+!Sample1.jpeg
+!Sample2.jpeg

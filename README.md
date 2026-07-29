@@ -14,6 +14,14 @@ The interface lets you browse available images, draw exterior polygons, add hole
 - JSON annotation storage compatible with the image filename
 - Automatic geometry validation using Shapely
 
+## Interface preview
+
+The annotation interface provides an image browser, drawing toolbar, canvas, and label selection controls.
+
+![Segmentation annotation interface](Sample1.jpeg)
+
+![Annotation workflow](Sample2.jpeg)
+
 ## Project layout
 
 ```text
